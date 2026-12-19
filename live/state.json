@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:25:00.000Z",
+  "generated": "2026-12-19T06:06:00.000Z",
   "chart": "2026-12-19T12:00:00.000Z",
   "az": 150,
   "alt": 68,
@@ -19,7 +19,7 @@
   "stars": 1073,
   "shoji": {
     "weather": {
-      "cloud": 61,
+      "cloud": 50,
       "code": 2,
       "precip": 0,
       "wind": 1.8
@@ -33,12 +33,12 @@
     },
     "light": {
       "kind": "sun",
-      "k": 0.53,
-      "dA": -37.3,
-      "alt": 21.4
+      "k": 0.59,
+      "dA": 44.6,
+      "alt": 16.5
     },
-    "sunAlt": 21.4,
-    "cloud": 0.61,
+    "sunAlt": 16.5,
+    "cloud": 0.5,
     "wet": false,
     "wind": 1.8,
     "lamp": 0
