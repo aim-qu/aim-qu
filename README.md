@@ -3,7 +3,7 @@
 <!-- /live:sky -->
 
 <!-- live:shoji -->
-<p align="center"><img src="./live/shoji.svg?v=apbb" width="100%" alt="障子に映る竹の影。三秒たつと一枚があいて、外の竹林が見える。七十二候の大雪末候「鱖魚群（さけのうおむらがる）」"></p>
+<p align="center"><img src="./live/shoji.svg?v=apbg" width="100%" alt="障子に映る竹の影。三秒たつと一枚があいて、外の竹林が見える。七十二候の大雪末候「鱖魚群（さけのうおむらがる）」"></p>
 <!-- /live:shoji -->
 
 <!-- live:go -->
