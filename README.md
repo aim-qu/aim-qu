@@ -3,7 +3,7 @@
 <!-- /live:sky -->
 
 <!-- live:shoji -->
-<p align="center"><img src="./live/shoji.svg?v=aphz" width="100%" alt="障子に映る竹の影。三秒たつと一枚があいて、外の竹林が見える。七十二候の冬至次候「麋角解（おおしかのつのおつる）」"></p>
+<p align="center"><img src="./live/shoji.svg?v=api6" width="100%" alt="障子に映る竹の影。三秒たつと一枚があいて、外の竹林が見える。七十二候の冬至次候「麋角解（おおしかのつのおつる）」"></p>
 <!-- /live:shoji -->
 
 <!-- live:go -->
