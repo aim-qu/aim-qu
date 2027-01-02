@@ -3,7 +3,7 @@
 <!-- /live:sky -->
 
 <!-- live:shoji -->
-<p align="center"><img src="./live/shoji.svg?v=apjy" width="100%" alt="障子に映る竹の影。三秒たつと一枚があいて、外の竹林が見える。七十二候の冬至末候「雪下出麦（ゆきわたりてむぎいづる）」"></p>
+<p align="center"><img src="./live/shoji.svg?v=apk3" width="100%" alt="障子に映る竹の影。三秒たつと一枚があいて、外の竹林が見える。七十二候の冬至末候「雪下出麦（ゆきわたりてむぎいづる）」"></p>
 <!-- /live:shoji -->
 
 <!-- live:go -->
